@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="354" viewBox="0 0 720 354" role="img" aria-label="资源森林导航：当前位于 1. 公共基础课 — 思政">
+<title>资源森林导航：当前位于 1. 公共基础课 — 思政</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC","Source Han Sans SC","Segoe UI",Arial,sans-serif}
+.root{font-size:16px;font-weight:600;fill:#1f2328}
+.tag{font-size:11px;fill:#656d76}
+.tag-box{fill:none;stroke:#d0d7de;stroke-width:1}
+.row{font-size:15px;fill:#424a53}
+.cur{font-size:20px;font-weight:700;fill:#1a7f37}
+.cur-bg{fill:#dcf3e2}
+.cur-label{font-size:15px;font-weight:600;fill:#1a7f37}
+.trunk{stroke:#a9b4be;stroke-width:1.5;stroke-linecap:round}
+.arrow{stroke:#1a7f37;stroke-width:2;stroke-linecap:round}
+.arrow-head{fill:#1a7f37}
+@media (prefers-color-scheme: dark){
+.root{fill:#e6edf3}.tag{fill:#8d96a0}.tag-box{stroke:#3d444d}.row{fill:#c9d1d9}
+.cur{fill:#3fb950}.cur-bg{fill:rgba(63,185,80,.16)}.cur-label{fill:#3fb950}
+.trunk{stroke:#59636e}.arrow{stroke:#3fb950}.arrow-head{fill:#3fb950}}</style>
+<text x="16" y="43" class="root">资源森林 RForest</text>
+<rect x="184" y="27" width="58" height="20" rx="10" class="tag-box"/>
+<text x="213" y="41" class="tag" text-anchor="middle">总仓库</text>
+<line x1="40" y1="37" x2="40" y2="320" class="trunk"/>
+<rect x="16" y="63" width="688" height="34" rx="8" class="cur-bg"/>
+<line x1="40" y1="80" x2="64" y2="80" class="trunk"/>
+<text x="76" y="87" class="cur">1. 公共基础课 — 思政</text>
+<line x1="562" y1="80" x2="612" y2="80" class="arrow"/>
+<polygon points="548,80 562,73 562,87" class="arrow-head"/>
+<text x="696" y="86" class="cur-label" text-anchor="end">本仓库</text>
+<line x1="40" y1="120" x2="64" y2="120" class="trunk"/>
+<text x="76" y="125" class="row">2. 公共基础课 — 工科/理科</text>
+<line x1="40" y1="160" x2="64" y2="160" class="trunk"/>
+<text x="76" y="165" class="row">3. 空天与力学</text>
+<line x1="40" y1="200" x2="64" y2="200" class="trunk"/>
+<text x="76" y="205" class="row">4. 智能科学</text>
+<line x1="40" y1="240" x2="64" y2="240" class="trunk"/>
+<text x="76" y="245" class="row">5. 理学院</text>
+<line x1="40" y1="280" x2="64" y2="280" class="trunk"/>
+<text x="76" y="285" class="row">6. 学科竞赛</text>
+<line x1="40" y1="320" x2="64" y2="320" class="trunk"/>
+<text x="76" y="325" class="row">7. 计算机</text>
+</svg>

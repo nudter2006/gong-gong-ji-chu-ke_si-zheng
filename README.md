@@ -1,6 +1,14 @@
 # 公共基础课-思政
 
-> 🌲 主仓库 · [资源森林 RForest（GitHub）](https://github.com/geekChen01/Resources-Forest) ｜ [Gitee 镜像](https://gitee.com/OpenSourceWalker/Resources-Forest)
+<!-- RFOREST-NAV:START — 由 Resources-Forest/tools/gen_nav.py 生成，请勿手动编辑本区块 -->
+> 主仓库 · [资源森林 RForest（GitHub）](https://github.com/nudter2006/Resources-Forest) ｜ [Gitee 镜像](https://gitee.com/OpenSourceWalker/Resources-Forest)
+>
+> ![资源森林导航 — 当前位于：1. 公共基础课 — 思政](.github/nav.svg)
+>
+> **导航站** · [在线浏览、搜索全部课程与真题](https://nudter2006.github.io/Resources-Forest/) ｜ [Cloudflare 镜像](https://resources-forest.pages.dev/)（离线版见主仓库 `docs/index.html`）
+>
+> **1. 公共基础课 — 思政** · [2. 公共基础课 — 工科/理科](https://github.com/nudter2006/gong-gong-ji-chu-ke-gong-ke-li-ke) · [3. 空天与力学](https://github.com/nudter2006/RForest_kong-tian) · [4. 智能科学](https://github.com/nudter2006/RForest-zhi-neng-ke-xue) · [5. 理学院](https://github.com/nudter2006/RForest-li-xue-yuan) · [6. 学科竞赛](https://github.com/geekChen01/RForest_xue-ke-jing-sai) · [7. 计算机](https://github.com/geekChen01/RForest_cs-resources)
+<!-- RFOREST-NAV:END -->
 
 解压密码：RForest_ndut
 ## 资源内容
